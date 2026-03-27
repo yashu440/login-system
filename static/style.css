@@ -1,0 +1,15 @@
+* { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+body { display:flex; justify-content:center; align-items:center; min-height:100vh; background:linear-gradient(135deg,#f9c5d1,#f6e2b3); }
+.container { width:100%; max-width:400px; padding:20px; }
+.card { background:white; border-radius:15px; padding:30px; box-shadow:0 10px 25px rgba(0,0,0,0.2); text-align:center; animation:slideIn 0.8s ease; }
+.dashboard { background:#fff5e6; }
+input { width:100%; padding:12px 15px; margin:10px 0; border:1px solid #ccc; border-radius:8px; font-size:16px; transition:0.3s; }
+input:focus { border-color:#f99ca2; outline:none; }
+button.btn { width:100%; padding:12px; background:#f99ca2; border:none; border-radius:8px; color:white; font-size:16px; cursor:pointer; transition:0.3s; }
+button.btn:hover { background:#ff6f91; transform:scale(1.05); }
+.text-center { margin-top:10px; font-size:14px; }
+.text-center a { color:#f99ca2; text-decoration:none; transition:0.3s; }
+.text-center a:hover { color:#ff6f91; text-decoration:underline; }
+@keyframes slideIn { 0% {opacity:0; transform:translateY(-30px);} 100% {opacity:1; transform:translateY(0);} }
+.fade-in { animation: slideIn 0.8s ease; }
+@media (max-width:480px){ .container{padding:10px;} .card{padding:20px;} }
